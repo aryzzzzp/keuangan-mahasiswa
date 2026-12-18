@@ -70,6 +70,9 @@ test/           unit test aturan bisnis
 ## Unduh APK
 [app-release.apk](https://github.com/aryzzzzp/keuangan-mahasiswa/releases/download/v1.0.0/app-release.apk)
 
+## Video Demo
+[Tonton video demo](https://www.loom.com/share/b525ea7152eb49c5a2c71fd725d2ce89)
+
 ## Screenshot
 | Transaksi | Form | Statistik | Anggaran |
 |---|---|---|---|
