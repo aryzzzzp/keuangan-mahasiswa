@@ -67,6 +67,9 @@ lib/widgets     komponen UI dan tampilan loading/kosong/error
 test/           unit test aturan bisnis
 ```
 
+## Unduh APK
+[app-release.apk](https://github.com/aryzzzzp/keuangan-mahasiswa/releases/download/v1.0.0/app-release.apk)
+
 ## Screenshot
 | Transaksi | Form | Statistik | Anggaran |
 |---|---|---|---|
